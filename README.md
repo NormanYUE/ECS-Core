@@ -16,8 +16,8 @@ Ember ECS 框架的基础组件库。提供空间变换、运动、时间、状�
 ```json
 {
   "dependencies": {
-    "com.ember.ecs": "1.10.1",
-    "com.ember.core": "0.1.0"
+    "com.ember.ecs": "1.16.0",
+    "com.ember.core": "2.1.9"
   }
 }
 ```

@@ -2,6 +2,16 @@
 
 All notable changes to Ember Core Components.
 
+## [2.1.9] — Depends on Ember 1.16.0
+
+### Changed
+
+- `com.ember.ecs` raised from 1.13.2 to 1.16.0. **No source changes in this package** — 1.14.0 through
+  1.16.0 add framework capabilities (version-aware handles, native buffer views, batch entity creation
+  and recycling) without changing existing API semantics, and this package has no call site that needs
+  to follow. The bump only keeps the exact versions on the dependency chain aligned: UPM resolves exact
+  versions, so a downstream package asking for 1.16.0 must not find this one still on 1.13.2.
+
 ## [2.1.8] — Package layout: development files hidden from Unity
 
 ### Changed

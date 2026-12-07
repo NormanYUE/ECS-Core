@@ -18,8 +18,8 @@ Unity Package Manager:
 ```json
 {
   "dependencies": {
-    "com.ember.ecs": "1.10.1",
-    "com.ember.core": "0.1.0"
+    "com.ember.ecs": "1.16.0",
+    "com.ember.core": "2.1.9"
   }
 }
 ```
